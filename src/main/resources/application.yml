@@ -1,0 +1,20 @@
+spring:
+  application.name: keycloak-basics-demo-service
+  web:
+    logging:
+      enable-logging-request-details: true
+  security:
+    oauth2:
+      resourceserver:
+        jwt:
+          issuer-uri: http://localhost:8080/realms/keycloak-basics
+
+server:
+  port: 8081
+
+logging:
+  level:
+    org.springframework.web: trace
+    org.springframework.web.filter.CommonsRequestLoggingFilter: trace
+    org.springframework.security: trace
+
